@@ -25,7 +25,7 @@ and a small browser game. Most of them are written in **Python**, ship as librar
 
 - **Artificial Intelligence**: large language models, AI agents, coding agents, RAG (retrieval-augmented generation),
   fine-tuning of local models, MCP servers, human-in-the-loop systems
-- **Bioinformatics**: methodological auditing of machine-learning pipelines and retrieval of the scientific literature
+- **Bioinformatics**
 - **Robotics**
 - **Neuroscience**
 - **Languages**: Python · Julia · Rust · JavaScript / HTML
