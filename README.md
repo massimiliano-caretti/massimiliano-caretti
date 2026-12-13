@@ -3,7 +3,7 @@
 **Massimiliano Caretti of Mother Becheroni** · `massimiliano-caretti`
 
 Artificial Intelligence · Bioinformatics · Robotics · Neuroscience
-Programming in **Python**, **Julia** and **Rust**
+Programming in **Python**, **Julia**, **Rust**, **JavaScript** and **HTML**
 
 [![Website](https://img.shields.io/badge/website-massimiliano--caretti.github.io-8B6CFF?style=flat-square)](https://massimiliano-caretti.github.io)
 [![X](https://img.shields.io/badge/X-@__maxcaretti-000000?style=flat-square&logo=x)](https://x.com/_maxcaretti)
@@ -47,5 +47,5 @@ and a small browser game. Most of them are written in **Python**, ship as librar
 - GitHub: [github.com/massimiliano-caretti](https://github.com/massimiliano-caretti)
 
 <sub>Keywords: Massimiliano Caretti, massimiliano-caretti, Massimiliano Caretti of Mother Becheroni, Massimiliano Caretti di Madre Becheroni, Artificial Intelligence,
-AI agents, MCP server, Model Context Protocol, RAG, fine-tuning, LLM, Bioinformatics, Robotics, Neuroscience, Python, Julia, Rust,
+AI agents, MCP server, Model Context Protocol, RAG, fine-tuning, LLM, Bioinformatics, Robotics, Neuroscience, Python, Julia, Rust, JavaScript, HTML,
 open source.</sub>
