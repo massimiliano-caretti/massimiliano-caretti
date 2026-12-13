@@ -13,10 +13,10 @@ Programming in **Python**, **Julia** and **Rust**
 
 ## About me
 
-I am **Massimiliano Caretti** (Massimiliano Caretti of Mother Becheroni). I build open-source software
-at the meeting point of **Artificial Intelligence**, **Bioinformatics**, **Robotics** and **Neuroscience**.
+I am **Massimiliano Caretti** (Massimiliano Caretti of Mother Becheroni). My fields are
+**Artificial Intelligence**, **Bioinformatics**, **Robotics** and **Neuroscience**.
 
-My projects are tools I use myself: a local AI engine with a coding agent, a messaging bridge that lets
+My open-source projects are a local AI engine with a coding agent, a messaging bridge that lets
 AI agents talk to a human, a falsification engine for new ideas, an auditor for machine-learning pipelines,
 and a small browser game. Most of them are written in **Python**, ship as libraries and **MCP servers**
 (Model Context Protocol), and are released under the MIT License.
