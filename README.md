@@ -6,7 +6,7 @@ Artificial Intelligence · Bioinformatics · Robotics · Neuroscience
 Programming in **Python**, **Julia**, **Rust**, **JavaScript** and **HTML**
 
 [![Website](https://img.shields.io/badge/website-massimiliano--caretti.github.io-8B6CFF?style=flat-square)](https://massimiliano-caretti.github.io)
-[![X](https://img.shields.io/badge/X-@__maxcaretti-000000?style=flat-square&logo=x)](https://x.com/_maxcaretti)
+[![X](https://img.shields.io/badge/X-@maxcaretti-000000?style=flat-square&logo=x)](https://x.com/maxcaretti)
 [![GitHub](https://img.shields.io/badge/GitHub-massimiliano--caretti-181717?style=flat-square&logo=github)](https://github.com/massimiliano-caretti)
 
 ---
@@ -43,7 +43,7 @@ and a small browser game. Most of them are written in **Python**, ship as librar
 ## Contact
 
 - Website: [massimiliano-caretti.github.io](https://massimiliano-caretti.github.io)
-- X: [@_maxcaretti](https://x.com/_maxcaretti)
+- X: [@maxcaretti](https://x.com/maxcaretti)
 - GitHub: [github.com/massimiliano-caretti](https://github.com/massimiliano-caretti)
 
 <sub>Keywords: Massimiliano Caretti, massimiliano-caretti, Massimiliano Caretti of Mother Becheroni, Massimiliano Caretti di Madre Becheroni, Artificial Intelligence,
